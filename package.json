@@ -1,7 +1,6 @@
 {
   "name": "dsh-abaaba-paint",
   "version": "0.6.1",
-  "private": true,
   "description": "A live vector paint studio for DSH agents: eleven tools, per-Session canvases, workspace persistence, cross-Session handoff artifacts, and an authenticated UI with zero runtime dependencies.",
   "type": "module",
   "main": "index.js",
@@ -68,5 +67,8 @@
   "homepage": "https://github.com/w11122qqwweess-spec/dsh-abaaba-paint#readme",
   "bugs": {
     "url": "https://github.com/w11122qqwweess-spec/dsh-abaaba-paint/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
